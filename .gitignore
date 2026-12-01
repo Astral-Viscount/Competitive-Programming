@@ -2,3 +2,8 @@
 Problems/Testing
 *.exe
 .cph/
+.exercism
+HELP.md
+__pycache__
+.pytest_cache
+HINTS.md
